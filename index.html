@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trivia Duel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Mind Master Trivia</h1>
+
+<!-- PLAYER SETUP -->
+<div id="player-box" class="page">
+  <h2>Enter Players</h2>
+  <input id="playerOne" placeholder="First Player Name">
+  <input id="playerTwo" placeholder="Second Player Name">
+  <br><br>
+  <button onclick="beginGame()">Start</button>
+  <p id="nameError" class="warn"></p>
+</div>
+
+<!-- CATEGORY PAGE -->
+<div id="category-box" class="page hide">
+  <h2 id="roundText"></h2>
+  <select id="categoryList"></select>
+  <br><br>
+  <button onclick="beginRound()">Play Round</button>
+</div>
+
+<!-- QUESTION PAGE -->
+<div id="question-box" class="page hide">
+  <h3 id="gameInfo"></h3>
+  <p id="scoreBoard"></p>
+  <h2 id="questionTitle"></h2>
+  <div id="answerList"></div>
+  <div id="result" class="warn"></div>
+  <br>
+  <button id="nextQuestionBtn" disabled onclick="goNext()">Next</button>
+</div>
+
+<!-- ROUND END -->
+<div id="round-box" class="page hide">
+  <h2>Round Finished</h2>
+  <button id="continueBtn" onclick="continueGame()">Next Round</button>
+  <button onclick="finishGame()">End Game</button>
+</div>
+
+<!-- FINAL RESULT -->
+<div id="result-box" class="page hide">
+  <h2>Game Result</h2>
+  <p id="finalScore"></p>
+  <h3 id="resultText"></h3>
+  <button onclick="restartGame()">Quiz Duel Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
